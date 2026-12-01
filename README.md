@@ -18,20 +18,7 @@ Every diagnostic rule carries a printed-page citation to that source. Rules are 
 
 Open `index.html` in any modern browser. No backend or installation required. The entire application is a single self-contained HTML file.
 
-## Embedding
 
-Embed via iframe on any page:
-
-```html
-<iframe
-  src="https://YOUR-HOST/index.html"
-  title="CD4 Flow Cytometry Interpretation"
-  loading="lazy"
-  style="width:100%;min-height:900px;border:0;"
-></iframe>
-```
-
-See the project documentation for full embedding and SEO guidance.
 
 ## Privacy
 
